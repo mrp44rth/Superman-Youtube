@@ -1,0 +1,6 @@
+{
+  "name": "p44rth",
+  "description": "A minimal, clean web browser that directly opens youtube.com with Picture-in-Picture mode, seamless background audio playback, fullscreen support, ad-skipping, and zero headers or navigation chrome.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

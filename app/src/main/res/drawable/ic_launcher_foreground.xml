@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Iconic YouTube white play triangle centered in the 66dp safe zone -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M 45,38 C 43.5,37 42,37.9 42,39.7 L 42,68.3 C 42,70.1 43.5,71 45,70 L 69.8,55.7 C 71.4,54.8 71.4,53.2 69.8,52.3 Z" />
+</vector>
